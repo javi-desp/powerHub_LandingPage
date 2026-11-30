@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para comunidades de propietarios · PowerHub</title>
+<meta name="description" content="Calcula cuánto puede ahorrar tu comunidad de vecinos con autoconsumo colectivo y pide un estudio de viabilidad gratuito con propuesta para la junta.">
+<meta name="theme-color" content="#0f4c3a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='8' fill='%230f4c3a'/%3E%3Cpath d='M8 19.5 17 11.5l9 8' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='17' cy='22.6' r='2.7' fill='%23e3a01b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-check-circle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.5 2.7 2.7L16.5 9.5"/></g></symbol>
+<symbol id="i-x-circle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="m9 9 6 6M15 9l-6 6"/></g></symbol>
+<symbol id="i-half-circle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5a9.5 9.5 0 0 1 0 19z" fill="currentColor"/></g></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m6 6-6-6 6-6"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 10.5 12 3l9 7.5M5 9v11a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9"/></symbol>
+<symbol id="i-building" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17M16 9h3a1 1 0 0 1 1 1v11M2 21h20"/><path d="M8 7h4M8 11h4M8 15h4"/></g></symbol>
+<symbol id="i-briefcase" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></g></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18M7 15l4-4 3 3 6-6"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></g></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></g></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></g></symbol>
+<symbol id="i-scale" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></symbol>
+<symbol id="i-plug" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 2v5M15 2v5M6 7h12v4a6 6 0 0 1-12 0zM12 17v5"/></symbol>
+<symbol id="i-euro" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M18 6.5A7 7 0 1 0 18 17.5M4 10h10M4 14h10"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6zM9 12l2 2 4-4"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></g></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></g></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></g></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="m12 3 9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol>
+<symbol id="i-handshake" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m11 17 2 2a1.4 1.4 0 0 0 2-2M13 15l2.5 2.5a1.4 1.4 0 0 0 2-2l-3-3M7 13l3.5 3.5a1.4 1.4 0 0 0 2-2L10 12M2 12l4-4 3 1 3-3 4 1 6 5-3 3M2 12l5 5"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 6a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></g></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></g></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.4 12 20 12 20z"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></symbol>
+</defs>
+</svg>
+<div class="proto-bar" role="note"><strong>Prototipo</strong> · Los proyectos, precios y cifras de clientes son ilustrativos. Este sitio no envía datos.</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="PowerHub, página de inicio"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#0f4c3a"/><path d="M8 19.5 17 11.5l9 8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="22.6" r="2.7" fill="#e3a01b"/></svg><span>PowerHub</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+      <svg width="22" height="22" aria-hidden="true"><use href="#i-menu"/></svg><span class="sr-only">Abrir menú</span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Principal">
+      <ul>
+        <li><a href="particulares.html" aria-current="page">Particulares</a></li>
+        <li><a href="administradores.html">Administradores de fincas</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <a class="btn btn-primary btn-block nav-cta" href="contacto.html">Solicitar estudio gratuito</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm btn-header" href="contacto.html">Solicitar estudio gratuito</a>
+    </div>
+  </div>
+</header>
+<main id="contenido" tabindex="-1">
+<section class="page-hero" aria-labelledby="ph-title">
+  <div class="hero-media"><img src="assets/img/edificio-sol.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></div>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="index.html">Inicio</a></li><li><span aria-current="page">Particulares</span></li></ol></nav>
+    <p class="eyebrow">Para vecinos y presidentes</p>
+    <h1 id="ph-title">Vuestra comunidad energética, sin complicaciones.</h1>
+    <p class="lead">Os decimos cuánto podéis ahorrar, os preparamos la propuesta para la junta y nos ocupamos de todo lo técnico y jurídico hasta que llega la primera factura con ahorro.</p>
+    <div class="hero-actions">
+      <a class="btn btn-light" href="contacto.html?perfil=presidente">Solicitar estudio gratuito <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-outline-light" href="#calculadora">Calcular mi ahorro</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="suena-title">
+  <div class="container split">
+    <figure class="quote-block m-0" style="margin:0">
+      <blockquote>“Ya hablamos de poner placas el año pasado, pero al final no sabíamos ni a quién llamar ni cómo se reparte el ahorro.”</blockquote>
+      <figcaption>Lo que escuchamos una y otra vez en comunidades de vecinos.</figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow">¿Os suena?</p>
+      <h2 id="suena-title">Sabemos por qué se atascan los proyectos</h2>
+      <p class="lead">No es falta de interés. Es que nadie tiene tiempo de convertirse en experto en coeficientes de reparto, estatutos y trámites con la distribuidora.</p>
+      <ul class="check-list mt-3">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>No sabéis por dónde empezar ni a quién llamar.</span></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Los trámites y el reparto del ahorro os parecen opacos.</span></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Teméis que la junta no lo apruebe por desconfianza o por coste.</span></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>El administrador no tiene tiempo ni herramientas para impulsarlo.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="roles-title">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">Cómo trabajamos</p>
+      <h2 id="roles-title">Vosotros decidís. Nosotros hacemos el resto.</h2>
+      <p class="lead">Así se reparte el trabajo en cada fase del proyecto.</p>
+    </div>
+    <div class="roles" role="table" aria-label="Reparto de tareas entre la comunidad y PowerHub">
+      <div class="roles-row roles-head" role="row"><div role="columnheader">Fase</div><div role="columnheader">Lo que hace la comunidad</div><div role="columnheader" class="us">Lo que hace PowerHub</div></div>
+      <div class="roles-row" role="row"><div class="roles-step" role="rowheader"><small>Fase 1</small>Estudio de viabilidad</div><div role="cell" data-label="La comunidad"><p>Nos envía una factura de luz y la dirección del edificio.</p></div><div role="cell" class="us-cell" data-label="PowerHub"><p>Analiza el tejado y los consumos, y calcula ahorro, inversión y plazos en 48 horas.</p></div></div>
+      <div class="roles-row" role="row"><div class="roles-step" role="rowheader"><small>Fase 2</small>Junta de propietarios</div><div role="cell" data-label="La comunidad"><p>Incluye el punto en el orden del día y vota.</p></div><div role="cell" class="us-cell" data-label="PowerHub"><p>Prepara la propuesta, un resumen para los vecinos y, si lo pedís, asiste para resolver dudas.</p></div></div>
+      <div class="roles-row" role="row"><div class="roles-step" role="rowheader"><small>Fase 3</small>Constitución</div><div role="cell" data-label="La comunidad"><p>Firma los documentos.</p></div><div role="cell" class="us-cell" data-label="PowerHub"><p>Redacta los estatutos y los acuerdos de reparto conforme a la normativa.</p></div></div>
+      <div class="roles-row" role="row"><div class="roles-step" role="rowheader"><small>Fase 4</small>Instalación</div><div role="cell" data-label="La comunidad"><p>Elige el instalador entre las ofertas comparadas.</p></div><div role="cell" class="us-cell" data-label="PowerHub"><p>Solicita y compara presupuestos de instaladores homologados y supervisa la obra.</p></div></div>
+      <div class="roles-row" role="row"><div class="roles-step" role="rowheader"><small>Fase 5</small>Puesta en marcha</div><div role="cell" data-label="La comunidad"><p>Disfruta del ahorro.</p></div><div role="cell" class="us-cell" data-label="PowerHub"><p>Gestiona los trámites con la distribuidora, el reparto mensual y las altas y bajas de vecinos.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="calculadora" aria-labelledby="calc-title">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">Calculadora</p>
+      <h2 id="calc-title">¿Cuánto podría ahorrar vuestra comunidad?</h2>
+      <p class="lead">Una primera estimación en segundos. El estudio gratuito os dará la cifra real de vuestro edificio.</p>
+    </div>
+    <div class="calculator" id="calc-particulares">
+      <form class="calc-inputs" onsubmit="return false" aria-label="Datos del edificio">
+        <div class="range-field">
+          <div class="range-head"><label for="c-viv">Viviendas en el edificio</label><output id="o-viv" for="c-viv">36 viviendas</output></div>
+          <input type="range" id="c-viv" min="8" max="120" step="1" value="36">
+          <div class="range-scale" aria-hidden="true"><span>8</span><span>120</span></div>
+        </div>
+        <div class="range-field">
+          <div class="range-head"><label for="c-fac">Factura media de luz por vivienda</label><output id="o-fac" for="c-fac">65 €/mes</output></div>
+          <input type="range" id="c-fac" min="30" max="150" step="5" value="65">
+          <div class="range-scale" aria-hidden="true"><span>30 €</span><span>150 €</span></div>
+        </div>
+        <div class="range-field">
+          <div class="range-head"><label for="c-part">Vecinos que participan</label><output id="o-part" for="c-part">60 %</output></div>
+          <input type="range" id="c-part" min="20" max="100" step="5" value="60">
+          <div class="range-scale" aria-hidden="true"><span>20 %</span><span>100 %</span></div>
+        </div>
+      </form>
+      <div class="calc-output" aria-live="polite">
+        <h3>Ahorro anual estimado para la comunidad</h3>
+        <div class="calc-big"><span id="r-total">4.938</span> <small>€ / año</small></div>
+        <dl>
+          <dt>Por vivienda participante</dt><dd id="r-viv">195 € / año</dd>
+          <dt>Viviendas participantes</dt><dd id="r-n">22 de 36</dd>
+          <dt>Zonas comunes</dt><dd id="r-comunes">648 € / año</dd>
+          <dt>Coste del estudio</dt><dd>0 €</dd>
+        </dl>
+        <a class="btn btn-light btn-block" href="contacto.html?perfil=presidente">Obtener la cifra real</a>
+        <p class="fine">Estimación orientativa: supone un ahorro del 25 % en la factura de los participantes. No constituye una oferta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="dudas-title">
+  <div class="container split wide-right" style="align-items:start">
+    <div>
+      <p class="eyebrow">Respuestas claras</p>
+      <h2 id="dudas-title">Las dudas de la junta, resueltas antes de votar</h2>
+      <p class="lead">Nuestra propuesta responde a las preguntas que siempre salen en la reunión.</p>
+      <div class="media-frame landscape mt-4"><img src="assets/img/firma.jpg" alt="Persona firmando un documento sobre una mesa" loading="lazy"></div>
+    </div>
+    <div>
+      <div class="objection"><h3>“Es muy complicado.”</h3><p>Os damos un calendario con cada paso y un responsable de PowerHub como único interlocutor. Vosotros solo votáis y firmáis.</p></div>
+      <div class="objection"><h3>“¿Cuánto nos va a costar de verdad?”</h3><p>Antes de firmar nada tenéis el precio cerrado del acompañamiento y varias ofertas de instalación comparadas línea a línea.</p></div>
+      <div class="objection"><h3>“¿Y si luego no funciona?”</h3><p>Seguimos con vosotros después de la instalación: producción, reparto y ahorro de cada vecino, visibles cada mes.</p></div>
+      <div class="objection"><h3>“No todos los vecinos quieren.”</h3><p>No hace falta que participen todos. Se puede empezar con los interesados y sumar al resto más adelante.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="precios" aria-labelledby="precios-title">
+  <div class="container">
+    <div class="section-header center">
+      <p class="eyebrow">Precios</p>
+      <h2 id="precios-title">Transparentes desde el primer día</h2>
+      <p class="lead">Empezar no cuesta nada. Solo pagáis si decidís seguir adelante.</p>
+    </div>
+    <div class="grid grid-3" style="align-items:stretch">
+      <div class="price-card">
+        <h3>Estudio de viabilidad</h3>
+        <p class="desc">Para saber si merece la pena, sin compromiso.</p>
+        <div class="price-amount">0 €</div>
+        <p class="price-note">Por comunidad</p>
+        <ul class="check-list">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ahorro, inversión y plazo estimados</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Entrega en 48 horas</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Propuesta lista para la junta</li>
+        </ul>
+        <a class="btn btn-secondary btn-block" href="contacto.html?perfil=presidente">Solicitar estudio</a>
+      </div>
+      <div class="price-card is-featured">
+        <span class="ribbon">Más completo</span>
+        <h3>Puesta en marcha</h3>
+        <p class="desc">Todo lo necesario hasta que la comunidad funciona.</p>
+        <div class="price-amount">200–500 €</div>
+        <p class="price-note">Pago único según tamaño del edificio</p>
+        <ul class="check-list">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Constitución, estatutos y acuerdos de reparto</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Comparativa de instaladores homologados</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Trámites con la distribuidora</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Asistencia a la junta</li>
+        </ul>
+        <a class="btn btn-primary btn-block" href="contacto.html?perfil=presidente">Empezar ahora</a>
+      </div>
+      <div class="price-card">
+        <h3>Gestión continua</h3>
+        <p class="desc">Para que todo siga funcionando sin preocuparos.</p>
+        <div class="price-amount" style="font-size:2rem">Cuota mensual</div>
+        <p class="price-note">Por vivienda participante</p>
+        <ul class="check-list">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Reparto y liquidación mensual</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Área privada para cada vecino</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Altas, bajas y cambios de coeficientes</li>
+        </ul>
+        <a class="btn btn-secondary btn-block" href="contacto.html?perfil=presidente">Consultar</a>
+      </div>
+    </div>
+    <p class="source-note center">La instalación la paga la comunidad directamente al instalador que elija. Los instaladores abonan a PowerHub una comisión por proyecto cerrado, que nunca se repercute en el precio.</p>
+  </div>
+</section>
+
+<section class="section section-soft" id="faq" aria-labelledby="faq-title">
+  <div class="container split wide-right" style="align-items:start">
+    <div>
+      <p class="eyebrow">Preguntas frecuentes</p>
+      <h2 id="faq-title">Lo que más nos preguntan</h2>
+      <p class="lead">¿No encuentras tu respuesta? Escríbenos y te contestamos en un día laborable.</p>
+      <a class="link-arrow" href="contacto.html">Contactar con el equipo <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="faq">
+      <details><summary>¿Qué es exactamente una comunidad energética?<span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>Es una entidad formada por vecinos, pequeñas empresas o ayuntamientos que producen y comparten energía renovable, normalmente con placas solares. Su finalidad principal es dar beneficios ambientales, económicos o sociales a sus socios, no ganar dinero.</p></div></details>
+      <details><summary>¿Quién decide si se hace?<span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>La junta de propietarios, según la Ley de Propiedad Horizontal. Os preparamos una propuesta clara para que la decisión sea informada y sencilla.</p></div></details>
+      <details><summary>¿La instalación será nuestra?<span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>Sí. A diferencia de los modelos en los que una empresa invierte y explota la instalación, con PowerHub la instalación y el beneficio son de la comunidad. Ningún socio puede tener más del 40 % del voto.</p></div></details>
+      <details><summary>¿Hay ayudas o subvenciones?<span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>Sí. El MITECO y el IDAE han apoyado 262 comunidades energéticas con fondos europeos, y hay programas autonómicos. En el estudio os indicamos las ayudas a las que podéis optar.</p></div></details>
+      <details><summary>¿Qué pasa si un vecino vende su piso?<span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>Gestionamos la baja y el alta del nuevo propietario y recalculamos los coeficientes de reparto. No afecta al resto de vecinos.</p></div></details>
+      <details><summary>¿Cuánto se tarda en empezar a ahorrar?<span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>Depende sobre todo de cuándo se convoque la junta y de los plazos de la distribuidora. Como orientación, entre tres y seis meses desde la aprobación.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="cta-p-title">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2 id="cta-p-title">Estudio de viabilidad gratuito en 48 horas</h2>
+        <p>Con una factura de luz y la dirección del edificio es suficiente para empezar.</p>
+      </div>
+      <div class="actions"><a class="btn btn-light" href="contacto.html?perfil=presidente">Solicitar estudio <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" aria-label="PowerHub, página de inicio"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#0f4c3a"/><path d="M8 19.5 17 11.5l9 8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="22.6" r="2.7" fill="#e3a01b"/></svg><span>PowerHub</span></a>
+        <p>La plataforma que lleva a las comunidades de vecinos desde la idea hasta la primera factura con ahorro. Sin ceder la propiedad de la instalación.</p>
+      </div>
+      <nav aria-labelledby="f-servicios">
+        <h2 id="f-servicios">Servicios</h2>
+        <ul>
+          <li><a href="particulares.html">Para comunidades</a></li>
+          <li><a href="administradores.html">Para administradores</a></li>
+          <li><a href="particulares.html#precios">Precios</a></li>
+          <li><a href="contacto.html">Estudio gratuito</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-empresa">
+        <h2 id="f-empresa">Empresa</h2>
+        <ul>
+          <li><a href="nosotros.html">Quiénes somos</a></li>
+          <li><a href="proyectos.html">Proyectos</a></li>
+          <li><a href="nosotros.html#modelo">Cómo ganamos dinero</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-ayuda">
+        <h2 id="f-ayuda">Ayuda</h2>
+        <ul>
+          <li><a href="particulares.html#faq">Preguntas frecuentes</a></li>
+          <li><a href="administradores.html#faq-admin">Dudas de administradores</a></li>
+          <li><a href="nosotros.html#marco">Marco normativo</a></li>
+        </ul>
+      </nav>
+      <div class="footer-news">
+        <h2 id="f-news">Boletín mensual</h2>
+        <p>Ayudas, cambios normativos y novedades sobre comunidades energéticas. Un correo al mes.</p>
+        <form class="inline-form newsletter" novalidate aria-labelledby="f-news">
+          <label class="sr-only" for="news-email">Correo electrónico</label>
+          <input class="input" id="news-email" type="email" placeholder="tu@correo.es" autocomplete="email">
+          <button class="btn btn-light" type="submit">Suscribirme</button>
+        </form>
+        <p class="newsletter-msg small" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="mb-0">© 2026 PowerHub · Proyecto del Equipo 8. Prototipo sin actividad comercial.</p>
+      <ul>
+        <li><a href="legal.html#aviso">Aviso legal</a></li>
+        <li><a href="legal.html#privacidad">Privacidad</a></li>
+        <li><a href="legal.html#cookies">Cookies</a></li>
+        <li><a href="legal.html#accesibilidad">Accesibilidad</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<div class="cookie" id="cookie" role="region" aria-labelledby="cookie-title" hidden>
+  <h2 id="cookie-title">Tu privacidad</h2>
+  <p>Usamos solo cookies técnicas necesarias para que el sitio funcione. Puedes leer más en nuestra <a href="legal.html#cookies">política de cookies</a>.</p>
+  <div class="actions">
+    <button class="btn btn-secondary" type="button" data-cookie="rechazadas">Rechazar</button>
+    <button class="btn btn-primary" type="button" data-cookie="aceptadas">Aceptar</button>
+  </div>
+</div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
